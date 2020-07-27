@@ -6,6 +6,6 @@
 
 # Views
 ## Login
-## 'Promoted Associates'
-## 'SWOTs'
-## 'SWOT Creation'
+## Promoted Associates
+## SWOTs
+## SWOT Creation
