@@ -3,5 +3,5 @@
 
 ## Components:
 * [DisplayAssociates](https://github.com/revaturelabs/csm-frontend/wiki/displayAssociatesComponent)
-** [DisplayAssociate](https://github.com/revaturelabs/csm-frontend/wiki/displayAssociateComponent)
-*** [Evaluations](https://github.com/revaturelabs/csm-frontend/wiki/evaluationsComponent)
+* [DisplayAssociate](https://github.com/revaturelabs/csm-frontend/wiki/displayAssociateComponent)
+* [Evaluations](https://github.com/revaturelabs/csm-frontend/wiki/evaluationsComponent)
