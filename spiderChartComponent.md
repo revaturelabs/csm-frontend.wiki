@@ -37,7 +37,7 @@ The following tables list the top level keys for the object. For more informatio
 | `labels`  | `props.spiderLabels`  | array | Contains an array string labels for each arm of the radar chart. |
 | `datasets` | n/a | array of object literals | Contains a array of object literals. Each object literal represents a set of points on the radar chart. `dataset[0]` is the set for individual associate data, `dataset[1]` is the set for the batch averages. |
 
-### `const options`
+### `options`
 The `object` variable is a json object used to set style settings for the Radar component. It is passed to the Radar as an `options` property.
 
 Please review the Chart.js documentation for more information.
