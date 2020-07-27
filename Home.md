@@ -2,4 +2,4 @@
 #### Welcome to the csm-frontend wiki!
 
 *[ReadMe](https://github.com/revaturelabs/csm-frontend/wiki/Readme)
-*[Backend] (https://github.com/revaturelabs/csm-backend)
+*[Backend](https://github.com/revaturelabs/csm-backend)
