@@ -6,6 +6,10 @@
 
 # Views
 ## Login
+* [Component Diagram](https://github.com/revaturelabs/csm-frontend/wiki/loginDiagram) 
 ## Promoted Associates
+* [Component Diagram](https://github.com/revaturelabs/csm-frontend/wiki/promotedDiagram)
 ## SWOTs
+* [Component Diagram](https://github.com/revaturelabs/csm-frontend/wiki/viewSwotDiagram)
 ## SWOT Creation
+* [Component Diagram](https://github.com/revaturelabs/csm-frontend/wiki/editSwotDiagram)
