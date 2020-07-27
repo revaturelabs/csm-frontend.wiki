@@ -10,6 +10,6 @@
 ## Promoted Associates
 * [Component Diagram](https://github.com/revaturelabs/csm-frontend/wiki/promotedDiagram)
 ## SWOTs
-* [Component Diagram](https://github.com/revaturelabs/csm-frontend/wiki/viewSwotDiagram)
+* [Component Diagram](https://github.com/revaturelabs/csm-frontend/wiki/View-Associate-SWOTs-Diagram#view-swots-component-diagram)
 ## SWOT Creation
 * [Component Diagram](https://github.com/revaturelabs/csm-frontend/wiki/SWOT-Creation-Diagram#swot-creation-component-diagram)
