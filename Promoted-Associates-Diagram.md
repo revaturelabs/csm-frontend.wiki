@@ -6,3 +6,4 @@
 > * [DisplayAssociate](https://github.com/revaturelabs/csm-frontend/wiki/displayAssociateComponent)
 >> * [Evaluations](https://github.com/revaturelabs/csm-frontend/wiki/evaluationsComponent)
 >>> * [SpiderChart]
+>>> * [QC](https://github.com/revaturelabs/csm-frontend/wiki/QCComponent)
