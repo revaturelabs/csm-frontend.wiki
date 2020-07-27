@@ -12,4 +12,4 @@
 ## SWOTs
 * [Component Diagram](https://github.com/revaturelabs/csm-frontend/wiki/viewSwotDiagram)
 ## SWOT Creation
-* [Component Diagram](https://github.com/revaturelabs/csm-frontend/wiki/editSwotDiagram)
+* [Component Diagram](https://github.com/revaturelabs/csm-frontend/wiki/SWOT-Creation-Diagram#swot-creation-component-diagram)
