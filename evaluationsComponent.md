@@ -4,7 +4,7 @@ The evaluations component serves as a wrapper for the Spider Chart component, th
 
 It is displayed on the 'Promoted Last Week' view, as well as on the 'Edit Swot' view.
 
-## TODO: Add image of view with component Labels
+![technical Status and QC](https://i.ibb.co/5v6DfJR/technical-Status-And-QC.png)
 
 ## State/Redux:
 Due to the fact that it is utilized on the 'Promoted Last Week' view which houses dozens of DisplayAssociate components that each house their own Evaluations component, it is impractical to utilize the Redux store for every associate. Instead, the Evaluations component uses the useState hook to manage its own state independently of all other associates. 
