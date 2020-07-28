@@ -1,6 +1,6 @@
 # SWOT Creation Component Diagram
 ![Create a swot](https://i.ibb.co/JxnFKZf/build-Swat-Part-One.png)
-![creating a swot note](https://i.ibb.co/6wk2jkx/build-Swat-Part-Two.png)
+![creating a swot note](https://i.ibb.co/wcnBND7/build-Swat-Part-Two.png)
 
 ## Components:
 * [SwotPage](https://github.com/revaturelabs/csm-frontend/wiki/swotPageComponent)
