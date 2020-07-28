@@ -9,8 +9,19 @@ It is displayed on the 'Promoted Last Week' view, as well as on the 'Edit Swot' 
 ## State/Redux:
 Due to the fact that it is utilized on the 'Promoted Last Week' view which houses dozens of DisplayAssociate components that each house their own Evaluations component, it is impractical to utilize the Redux store for every associate. Instead, the Evaluations component uses the useState hook to manage its own state independently of all other associates. 
 
-### `...`
-* ...
+### `spiderLabels`, `setSpiderLabels()`
+* The `spiderLabels` array is generated during the `getEvals()` function. It contains an array of strings pulled from each `resp.data.batch_spider.assessmentType`. 
+* It is passed to the SpiderChart Component as a spiderLabel property, where it is used in the labels for the datasets in the radar chart.
+
+### `batchSpiderData`, `setBatchSpiderData()`
+
+### `associateSpiderData`, `setAssociateSpiderData()`
+
+### `qcSkills`, `setQCSkills()`
+
+### `qcData`, `setQCData()`
+
+### `qcNotes`, `setQCNotes()`
 
 ## Props:
 ### `...` 
