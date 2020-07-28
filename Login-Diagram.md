@@ -1,5 +1,5 @@
 # Login Component Diagram
-## TODO: Add image of view with component Labels
+![Login View](https://i.ibb.co/d5scF58/login-View.png)
 
 ## Components:
 * [Login](https://github.com/revaturelabs/csm-frontend/wiki/loginComponent)
