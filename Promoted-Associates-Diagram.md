@@ -1,5 +1,5 @@
 # Promoted Associates Component Diagram
-![See Promoted Associates](https://ibb.co/VJhFKjn)
+![See Promoted Associates](https://i.ibb.co/rFLBW78/associates-by-batch.png)
 
 ## Components:
 * [DisplayAssociates](https://github.com/revaturelabs/csm-frontend/wiki/displayAssociatesComponent)
