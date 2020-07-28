@@ -1,5 +1,5 @@
 # Promoted Associates Component Diagram
-## TODO: Add image of view with component Labels
+![See Promoted Associates](https://ibb.co/VJhFKjn)
 
 ## Components:
 * [DisplayAssociates](https://github.com/revaturelabs/csm-frontend/wiki/displayAssociatesComponent)
