@@ -1,5 +1,5 @@
 # View Swots Component Diagram
-## TODO: Add image of view with component Labels
+![Swots](https://i.ibb.co/s6QmNMZ/swot-summery.png)
 
 ## Components:
 * [ViewSwots](https://github.com/revaturelabs/csm-frontend/wiki/viewSwotsComponent)
