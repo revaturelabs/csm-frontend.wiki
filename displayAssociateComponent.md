@@ -7,8 +7,6 @@ It is displayed on the 'Promoted Last Week' view.
 ## Diagram
 ![Display Associate Component](https://i.ibb.co/k5djRSR/Screen-Shot-2020-07-28-at-4-49-48-PM.png)
 
-
-
 ## State/Redux:
 Due to the fact that it is utilized on the 'Promoted Last Week' view which houses dozens of DisplayAssociate components, it is impractical to utilize the Redux store for every associate. 
 
@@ -26,3 +24,8 @@ Due to the fact that it is utilized on the 'Promoted Last Week' view which house
 ### `props.showNotes`
 * The `props.Notes` is a boolean that tracks whether or not the notes accordion should be displayed or not.
 * It is passed to the the QC component.
+
+## Components:
+> * [Evaluations](https://github.com/revaturelabs/csm-frontend/wiki/evaluationsComponent)
+>> * [SpiderChart](https://github.com/revaturelabs/csm-frontend/wiki/spiderChartComponent)
+>> * [QC](https://github.com/revaturelabs/csm-frontend/wiki/QC-Component)
