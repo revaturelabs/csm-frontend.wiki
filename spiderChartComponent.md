@@ -4,7 +4,7 @@ The spider chart component displays an associates average scores calculated from
 
 The spider chart is always a subcomponent of the Evaluations Component. It is displayed on the 'Promoted Last Week' view, as well as on the 'Edit Swot' view.
 
-## TODO: Add image of view with component Labels
+![Spider Chart](https://i.ibb.co/dMqCCwR/spider-Chart.png)
 
 ## State/Redux:
 This component does not write or utilize any form of state. It relies on the Evaluation component to make the `getEval()` call to the server and pass it props. 
