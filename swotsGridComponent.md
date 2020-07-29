@@ -9,7 +9,7 @@ This component takes no props.
 Updated by the SWOTs Grid when a user clicks on a SWOT to view it. If the trainer SWOT is clicked on, editable is set to `false`, otherwise it is set to `true`
 #### `SWOT`
 Updated by the SWOTs Grid when a user clicks on a SWOT to view it. The SWOTs Grid sets `SWOT` to hold the values of the SWOT being viewed.
-#### `displaySwots
+#### `displaySwots`
 Updated and read by the SWOTs Grid to filter the SWOTs shown by date.
 #### `associate.swot`
 Read by the SWOTs Grid to access the list of all SWOTs for an associate
