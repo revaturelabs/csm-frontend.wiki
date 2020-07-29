@@ -14,13 +14,13 @@
  └───styles
  │  │
  │  └───abstracts
- │  │  └───_variables.scss      // Global styling variables
+ │  │  └───_variables.scss      // Global styling variables.
  │  │  │ 
- │  │  └───_mixins.scss         // Styling functions boilerplate
+ │  │  └───_mixins.scss         // Styling functions boilerplate.
  │  │  │ 
- │  │  └───_typography.scss     // Global typography mixin functions
+ │  │  └───_typography.scss     // Global typography mixin functions.
  │  │
- │  └───main.scss               // Organizes all abstract SCSS files
+ │  └───main.scss               // Organizes all abstract SCSS files.
  │
  └───components 
  │  │
@@ -32,24 +32,24 @@
  │  │   └───Categories.test.js      // Test suite for the categories component.
  │  │
  │  └───DisplayAssociates
- │  │   └───DisplayAssociates.js    // The base component for the promotedlastweek view
+ │  │   └───DisplayAssociates.js    // The base component for the promotedlastweek view.
  │  │   │
- │  │   └───DisplayAssociate.js     // Accordions for each associate
+ │  │   └───DisplayAssociate.js     // Accordions for each associate.
  │  │   │
- │  │   └───DisplayAssociates.scss
+ │  │   └───DisplayAssociates.scss  // Promoted last week view base component styling.
  │  │
  │  └───Evaluations
- │  │   └───Evaluations.js          // Wrapper for Spider Chart and QC
+ │  │   └───Evaluations.js          // Wrapper for Spider Chart and QC.
  │  │   │
  │  │   └───Evaluations.scss        // Styling for the Spider Chart and QC wrapper.
  │  │
  │  └───Login
- │  │   └───Login.js                // The base component for the login view
+ │  │   └───Login.js                // The base component for the login view.
  │  │   │
  │  │   └───Login.scss              // Styling for the login view.
  │  │
  │  └───QC
- │  │   └───qc.js                   // QC line graph
+ │  │   └───qc.js                   // QC line graph container.
  │  │   │
  │  │   └───qc.css                  // Styling for the QC line graph container.
  │  │
@@ -64,46 +64,46 @@
  │  │   └───SpiderCharts.css        // Spider Chart radar graph wrapper styling.
  │  │
  │  └───SwotCategory
- │  │   └───SwotCategory.js         // Display component for a category and associated notes
+ │  │   └───SwotCategory.js         // Display component for a category and associated notes.
  │  │   │
- │  │   └───SwotCategory.test.js
+ │  │   └───SwotCategory.test.js    // Test suite for a Swot Category object.
  │  │   │
- │  │   └───SwotCategory.scss
+ │  │   └───SwotCategory.scss       // Styling for a Swot Category object.
  │  │
  │  └───SwotCharts
- │  │   └───SwotCharts.js           // 
+ │  │   └───SwotCharts.js           // Accordion for associate spider graph and line graph data.
  │  │
  │  └───SwotNoteModal
- │  │   └───SwotNoteModal.js        // Component for capturing notes on a category
+ │  │   └───SwotNoteModal.js        // Component for capturing notes on a category.
  │  │
  │  └───SwotNotes
- │  │   └───SwotNotes.js            // 
+ │  │   └───SwotNotes.js            // General purpose notes section used in the Create a Swot view.
  │  │
  │  └───SwotPage
  │  │   └───SwotPage.js             // Top-level view component for '/editSwot' page
  │  │   │
- │  │   └───SwotPage.css
+ │  │   └───SwotPage.css            // Styling for the top-level component of the '/editswot' page
  │  │
  │  └───SwotQuadrant
  │  │   └───SwotQuadrant.js         // Droppable SWOT section component
  │  │   │
- │  │   └───SwotQuadrant.css
+ │  │   └───SwotQuadrant.css        // Styling for the droppable SWOT section component.
  │  │
  │  └───SwotQuadrantTable
  │  │   └───SwotQuadrantTable.js    // Wrapper component for displaying categories in a SWOT section
  │  │
  │  └───SwotsBar
- │  │   └───SwotsBar.js             // 
+ │  │   └───SwotsBar.js             // Banner for managing the Create a SWOT view.
  │  │   │
- │  │   └───SwotsBar.css
+ │  │   └───SwotsBar.css            // Create a Swot view banner styling.
  │  │
  │  └───SwotsGrid
- │  │   └───SwotsGrid.js            // 
+ │  │   └───SwotsGrid.js            // Displays Swots in a mapped grid.
  │  │
  │  └───SwotTable
  │  │   └───SwotTable.js            // Wrapper component for the sections of a SWOT
  │  │   │
- │  │   └───SwotTable.css
+ │  │   └───SwotTable.css           // Styling for the SWOT wrapper.
  │  │
  │  └───ViewSwots
  │  │   └───ViewSwots.js            // Top-level component for the 'viewSwots' page
