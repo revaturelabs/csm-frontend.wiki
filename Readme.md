@@ -25,11 +25,11 @@
  └───components 
  │  │
  │  └───Categories
- │  │   └───Categories.js           // 
+ │  │   └───Categories.js           // Renders categories as a member of the view swots view (page).
  │  │   │
- │  │   └───Categories.scss
+ │  │   └───Categories.scss         // Styling for the categories component.
  │  │   │
- │  │   └───Categories.test.js
+ │  │   └───Categories.test.js      // Test suite for the categories component.
  │  │
  │  └───DisplayAssociates
  │  │   └───DisplayAssociates.js    // The base component for the promotedlastweek view
@@ -41,27 +41,27 @@
  │  └───Evaluations
  │  │   └───Evaluations.js          // Wrapper for Spider Chart and QC
  │  │   │
- │  │   └───Evaluations.scss
+ │  │   └───Evaluations.scss        // Styling for the Spider Chart and QC wrapper.
  │  │
  │  └───Login
  │  │   └───Login.js                // The base component for the login view
  │  │   │
- │  │   └───Login.scss
+ │  │   └───Login.scss              // Styling for the login view.
  │  │
  │  └───QC
  │  │   └───qc.js                   // QC line graph
  │  │   │
- │  │   └───qc.css
+ │  │   └───qc.css                  // Styling for the QC line graph container.
  │  │
  │  └───Search
- │  │   └───Search.js               //
+ │  │   └───Search.js               // Renders objects based on a searchable list of string data.
  │  │   │
- │  │   └───Search.test.js
+ │  │   └───Search.test.js          // Test suite for the search component.
  │  │
  │  └───SpiderCharts
- │  │   └───SpiderCharts.js         // Spider Chart radar graph
+ │  │   └───SpiderCharts.js         // Spider Chart radar graph wrapper component.
  │  │   │
- │  │   └───SpiderCharts.css
+ │  │   └───SpiderCharts.css        // Spider Chart radar graph wrapper styling.
  │  │
  │  └───SwotCategory
  │  │   └───SwotCategory.js         // Display component for a category and associated notes
