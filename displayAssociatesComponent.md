@@ -8,7 +8,7 @@ It is displayed on the 'Promoted Last Week' view.
 ![Display Associates Component](https://i.ibb.co/Tw8qSVW/Display-Associates.png)
 
 ## State/Redux:
-###`batchesState.batches`
+### `batchesState.batches`
 * `batchesState.batches` holds an object literal that contains all the data returned from the `getBatch()` call.
 * It is dispatched to the batches reducer.
 * It is used to populate the batch accordions.
