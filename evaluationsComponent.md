@@ -5,7 +5,7 @@ The evaluations component serves as a wrapper for the Spider Chart component, th
 It is displayed on the 'Promoted Last Week' view, as well as on the 'Edit Swot' view.
 
 ## Diagram
-![technical Status and QC](https://i.ibb.co/5v6DfJR/technical-Status-And-QC.png)
+![technical Status and QC](https://i.ibb.co/j62MbWM/Display-Associate.png)
 
 
 
