@@ -11,5 +11,6 @@
 >>> * [SwotNoteModal](https://github.com/revaturelabs/csm-frontend/wiki/swotNoteModalComponent)
 >>> * [SwotQuadrantTable](https://github.com/revaturelabs/csm-frontend/wiki/swotQuadrantTableComponent)
 >>>> * [SwotCategory](https://github.com/revaturelabs/csm-frontend/wiki/swotCategoryComponent)
+> * [SwotNotes](https://github.com/revaturelabs/csm-frontend/wiki/swotNotesComponent)
 > * [SwotCharts](https://github.com/revaturelabs/csm-frontend/wiki/swotChartComponent)
 >> * [Evaluations](https://github.com/revaturelabs/csm-frontend/wiki/evaluationsComponent)
