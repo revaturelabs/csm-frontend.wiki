@@ -5,7 +5,7 @@ The Display Associate component holds all the basic associate information for th
 It is displayed on the 'Promoted Last Week' view.
 
 ## Diagram
-![Display Associate Component](https://i.ibb.co/k5djRSR/Screen-Shot-2020-07-28-at-4-49-48-PM.png)
+![Display Associate Component](https://i.ibb.co/j62MbWM/Display-Associate.png)
 
 ## State/Redux:
 Due to the fact that it is utilized on the 'Promoted Last Week' view which houses dozens of DisplayAssociate components, it is impractical to utilize the Redux store for every associate. It does utilize the useState hook to keep track of independent variables that should not affect other DisplayAssociate components in the same view.
