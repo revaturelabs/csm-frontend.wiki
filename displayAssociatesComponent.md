@@ -5,7 +5,7 @@ The Display Associates component holds all the basic batch information, and hous
 It is displayed on the 'Promoted Last Week' view.
 
 ## Diagram
-TODO: Image
+![Display Associates Component](https://i.ibb.co/Tw8qSVW/Display-Associates.png)
 
 ## State/Redux:
 ###`batchesState.batches`
