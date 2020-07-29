@@ -64,7 +64,7 @@
  │  │   └───SpiderCharts.css
  │  │
  │  └───SwotCategory
- │  │   └───SwotCategory.js         // 
+ │  │   └───SwotCategory.js         // Display component for a category and associated notes
  │  │   │
  │  │   └───SwotCategory.test.js
  │  │   │
@@ -74,23 +74,23 @@
  │  │   └───SwotCharts.js           // 
  │  │
  │  └───SwotNoteModal
- │  │   └───SwotNoteModal.js        // 
+ │  │   └───SwotNoteModal.js        // Component for capturing notes on a category
  │  │
  │  └───SwotNotes
  │  │   └───SwotNotes.js            // 
  │  │
  │  └───SwotPage
- │  │   └───SwotPage.js             // 
+ │  │   └───SwotPage.js             // Top-level view component for '/editSwot' page
  │  │   │
  │  │   └───SwotPage.css
  │  │
  │  └───SwotQuadrant
- │  │   └───SwotQuadrant.js         // 
+ │  │   └───SwotQuadrant.js         // Droppable SWOT section component
  │  │   │
  │  │   └───SwotQuadrant.css
  │  │
  │  └───SwotQuadrantTable
- │  │   └───SwotQuadrantTable.js    // 
+ │  │   └───SwotQuadrantTable.js    // Wrapper component for displaying categories in a SWOT section
  │  │
  │  └───SwotsBar
  │  │   └───SwotsBar.js             // 
@@ -101,12 +101,12 @@
  │  │   └───SwotsGrid.js            // 
  │  │
  │  └───SwotTable
- │  │   └───SwotTable.js            // 
+ │  │   └───SwotTable.js            // Wrapper component for the sections of a SWOT
  │  │   │
  │  │   └───SwotTable.css
  │  │
  │  └───ViewSwots
- │  │   └───ViewSwots.js            // 
+ │  │   └───ViewSwots.js            // Top-level component for the 'viewSwots' page
  │  │
  │  └───Routing
  │  │   └───Routing.js              // Establishes routes
