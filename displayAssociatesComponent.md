@@ -9,7 +9,8 @@ TODO: Image
 
 ## State/Redux:
 ###`batchesState.batches`
-* `batchesState.batches` holds an object literal that contains all the data returned from the `getBatch()` call. It is used
+* `batchesState.batches` holds an object literal that contains all the data returned from the `getBatch()` call. 
+* It is used to populate the batch accordions.
 
 ### `manager`
 
@@ -18,6 +19,7 @@ TODO: Image
 * `activeIndex` holds an integer that keeps track of which Semantic UI accordion is open. 
 
 ## Components:
-> * [Evaluations](https://github.com/revaturelabs/csm-frontend/wiki/evaluationsComponent)
->> * [SpiderChart](https://github.com/revaturelabs/csm-frontend/wiki/spiderChartComponent)
->> * [QC](https://github.com/revaturelabs/csm-frontend/wiki/QC-Component)
+> * [DisplayAssociate](https://github.com/revaturelabs/csm-frontend/wiki/displayAssociateComponent)
+>> * [Evaluations](https://github.com/revaturelabs/csm-frontend/wiki/evaluationsComponent)
+>>> * [SpiderChart](https://github.com/revaturelabs/csm-frontend/wiki/spiderChartComponent)
+>>> * [QC](https://github.com/revaturelabs/csm-frontend/wiki/QC-Component)
