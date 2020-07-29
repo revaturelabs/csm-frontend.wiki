@@ -13,37 +13,129 @@
  src
  └───styles
  │  │
- │  └───variables.scss          // Global styling variables
- │  │ 
- │  └───mixins.scss             // Styling functions boilerplate
+ │  └───abstracts
+ │  │  └───_variables.scss      // Global styling variables
+ │  │  │ 
+ │  │  └───_mixins.scss         // Styling functions boilerplate
+ │  │  │ 
+ │  │  └───_typography.scss     // Global typography mixin functions
+ │  │
+ │  └───main.scss               // Organizes all abstract SCSS files
  │
  └───components 
  │  │
- │  └───Component1
- │  │   └───Component1.js       // React component
+ │  └───Categories
+ │  │   └───Categories.js       // 
  │  │   │
- │  │   └───Component1.css      // Associated styling (optionally .scss)
- │  │   ...
- │  └───Component2
- │  │   └───Component2.js
+ │  │   └───Categories.scss
  │  │   │
- │  │   └───Component2.css
+ │  │   └───Categories.test.js
+ │  │
+ │  └───DisplayAssociates
+ │  │   └───DisplayAssociates.js    // The base component for the promotedlastweek view
+ │  │   │
+ │  │   └───DisplayAssociate.js     // Accordions for each associate
+ │  │   │
+ │  │   └───DisplayAssociates.scss
+ │  │
+ │  └───Evaluations
+ │  │   └───Evaluations.js          // 
+ │  │   │
+ │  │   └───Evaluations.scss
+ │  │
+ │  └───Login
+ │  │   └───Login.js                // 
+ │  │   │
+ │  │   └───Login.scss
+ │  │
+ │  └───QC
+ │  │   └───qc.js                   //
+ │  │   │
+ │  │   └───qc.css
+ │  │
+ │  └───Search
+ │  │   └───Search.js               //
+ │  │   │
+ │  │   └───Search.test.js
+ │  │
+ │  └───SpiderCharts
+ │  │   └───SpiderCharts.js         // 
+ │  │   │
+ │  │   └───SpiderCharts.css
+ │  │
+ │  └───SwotCategory
+ │  │   └───SwotCategory.js         // 
+ │  │   │
+ │  │   └───SwotCategory.test.js
+ │  │   │
+ │  │   └───SwotCategory.scss
+ │  │
+ │  └───SwotCharts
+ │  │   └───SwotCharts.js           // 
+ │  │
+ │  └───SwotNoteModal
+ │  │   └───SwotNoteModal.js        // 
+ │  │
+ │  └───SwotNotes
+ │  │   └───SwotNotes.js            // 
+ │  │
+ │  └───SwotPage
+ │  │   └───SwotPage.js             // 
+ │  │   │
+ │  │   └───SwotPage.css
+ │  │
+ │  └───SwotQuadrant
+ │  │   └───SwotQuadrant.js         // 
+ │  │   │
+ │  │   └───SwotQuadrant.css
+ │  │
+ │  └───SwotQuadrantTable
+ │  │   └───SwotQuadrantTable.js    // 
+ │  │
+ │  └───SwotsBar
+ │  │   └───SwotsBar.js             // 
+ │  │   │
+ │  │   └───SwotsBar.css
+ │  │
+ │  └───SwotsGrid
+ │  │   └───SwotsGrid.js            // 
+ │  │
+ │  └───SwotTable
+ │  │   └───SwotTable.js            // 
+ │  │   │
+ │  │   └───SwotTable.css
+ │  │
+ │  └───ViewSwots
+ │  │   └───ViewSwots.js            // 
+ │  │
+ │  └───Routing
+ │  │   └───Routing.js              // 
  │  ...
  │
  └───reducers 
  │  │
  │  └───index.js                // Combined root reducer 
  │  │   
- │  └───reducer1.js             // Contained reducer chunks 
+ │  └───batchReducer.js         // Contained reducer for batch data 
  │  │   
- │  └───reducer2.js
+ │  └───evalReducer.js          // Contained reducer for Spider Chart & QC data 
+ │  │
+ │  └───managerReducer.js       // Contained reducer for manager data 
+ │  │
+ │  └───swotReducer.js          // Contained reducer for swot data 
  │  ...
  │
  └───services
  │  │
- │  └───service1.service.js     // Contained service
+ │  └───associate.service.js     // Contained service to /employees endpoints
  │  │   
- │  └───service2.service.js
+ │  └───batch.service.js         // Contained service to /batches endpoints       
+ │  │   
+ │  └───categories.service.js    // Contained service to /categories endpoints
+ │  │   
+ │  └───manager.service.js       // Contained service to /managers endpoints
+ │  │   
+ │  └───swot.service.js          // Contained service for posting a swot
  │  ...
  ...
 ```   
