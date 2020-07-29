@@ -9,11 +9,14 @@ TODO: Image
 
 ## State/Redux:
 ###`batchesState.batches`
-* `batchesState.batches` holds an object literal that contains all the data returned from the `getBatch()` call. 
+* `batchesState.batches` holds an object literal that contains all the data returned from the `getBatch()` call.
+* It is dispatched to the batches reducer.
 * It is used to populate the batch accordions.
 
 ### `manager`
-
+* `manager` holds an object literal that contains all of the data returned from the `login()` call. 
+* If no manager is currently in state, `manager` is dispatched from the `sessionStorage loggedUser` variable, which is also set during the `login()` call to persist the data.
+* It is used to filter batches by the manager that is assigned to them in the `newFilter()` and `handleFilter()` functions.
 
 ### `activeIndex, setActiveIndex()`
 * `activeIndex` holds an integer that keeps track of which Semantic UI accordion is open. 
