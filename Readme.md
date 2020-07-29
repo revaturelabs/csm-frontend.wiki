@@ -25,7 +25,7 @@
  └───components 
  │  │
  │  └───Categories
- │  │   └───Categories.js       // 
+ │  │   └───Categories.js           // 
  │  │   │
  │  │   └───Categories.scss
  │  │   │
@@ -39,17 +39,17 @@
  │  │   └───DisplayAssociates.scss
  │  │
  │  └───Evaluations
- │  │   └───Evaluations.js          // 
+ │  │   └───Evaluations.js          // Wrapper for Spider Chart and QC
  │  │   │
  │  │   └───Evaluations.scss
  │  │
  │  └───Login
- │  │   └───Login.js                // 
+ │  │   └───Login.js                // The base component for the login view
  │  │   │
  │  │   └───Login.scss
  │  │
  │  └───QC
- │  │   └───qc.js                   //
+ │  │   └───qc.js                   // QC line graph
  │  │   │
  │  │   └───qc.css
  │  │
@@ -59,7 +59,7 @@
  │  │   └───Search.test.js
  │  │
  │  └───SpiderCharts
- │  │   └───SpiderCharts.js         // 
+ │  │   └───SpiderCharts.js         // Spider Chart radar graph
  │  │   │
  │  │   └───SpiderCharts.css
  │  │
@@ -109,7 +109,7 @@
  │  │   └───ViewSwots.js            // 
  │  │
  │  └───Routing
- │  │   └───Routing.js              // 
+ │  │   └───Routing.js              // Establishes routes
  │  ...
  │
  └───reducers 
