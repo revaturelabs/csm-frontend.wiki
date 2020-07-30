@@ -22,5 +22,5 @@ Updates the redux store with matching categories.
 ## Sub-Components
 ### Semantic-UI-Components
 #### Input
-JSX <Input id="search" fluid onChange={findPattern} icon="search" placeholder="Search..." />
-HTML <div class="ui input"><input type="text" placeholder="Search..." /></div>
+JSX `<Input id="search" fluid onChange={findPattern} icon="search" placeholder="Search..." />`
+HTML `<div class="ui input"><input type="text" placeholder="Search..." /></div>`
