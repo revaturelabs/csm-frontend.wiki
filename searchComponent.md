@@ -1,5 +1,6 @@
 # Search Component - Searchable list
 Warning: This component must have a list of strings stored in the categories field in the Redux store in order to populate a searchable list of DOM elements. In addition, this component must have an empty list of strings in the displayCategories field in the Redux store in order to create a list of displayed objects based on the current search query.
+
 Note: When using this extensible component you should modify the categories and displayCategories fields to meet your code's readability requirements. However, you must update the useSelector and dispatch calls in this component; the useSelector, dispatch, and service call in the parent container SwotPage.js file; the categories.service.js call to the back-end; the back-end route that handles the /categories path, and file names.
 ## Description
 Provides a text input that searches a list of strings and renders the associated DOM elements.
