@@ -16,7 +16,7 @@ This component contains no props.
 Pulls the categories field from the Redux store in the SwotReducer.
 Note: This selector must have information populated in the Redux store in order to create a searchable list of objects. The application will fail if the store does not have populated data.
 ##### `findPattern(event) - Function`
-The findPattern function requires an onChange event to trigger it. Once triggered the input value of the search component is scrubbed for regular expressions. It is then searched against the list of categories populated in the Redux store and stores any strings that meet the substring match requirement. This display list is dispatched to the Redux store to display the selected list of elements.
+The findPattern function requires an onChange event to trigger it. Once triggered the input value of the search component escapes regular expression characters. This escaped search pattern is used search the categories list populated in the Redux store. Categories that match are stored in a new list. This new list is dispatched to the Redux store to display the selected list of elements.
 ##### `DisplayCategories - Dispatch`
 Updates the redux store with matching categories.
 ## Sub-Components
