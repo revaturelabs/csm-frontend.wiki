@@ -10,15 +10,13 @@ How it works:
 Upon entering the evaluations view, a useEffect event is triggered. This event queries the Caliber Staging Module's back-end controller, which queries the Spider Graph Data path in the Caliber API for spider graph data, line graph data, and the batch's curriculum. The category data is used to generate the categories input to this component. The displayCategories output of this component is displayed in the edit SWOT view. 
 ## Props
 This component contains no props.
-## Store
-### Dispatches
-#### swotReducer
-##### `Categories - Selector`
+## Variables & Functions
+### `Categories - Selector`
 Pulls the categories field from the Redux store in the SwotReducer.
 Note: This selector must have information populated in the Redux store in order to create a searchable list of objects. The application will fail if the store does not have populated data.
-##### `findPattern(event) - Function`
+### `findPattern(event) - Function`
 The findPattern function requires an onChange event to trigger it. Once triggered the input value of the search component escapes regular expression characters. This escaped search pattern is used search the categories list populated in the Redux store. Categories that match are stored in a new list. This new list is dispatched to the Redux store to display the selected list of elements.
-##### `DisplayCategories - Dispatch`
+### `DisplayCategories - Dispatch`
 Updates the redux store with matching categories.
 ## Sub-Components
 ### Semantic-UI-Components
