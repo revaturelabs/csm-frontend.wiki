@@ -3,6 +3,7 @@ Warning: This component must have an empty array of SWOT objects to filter, whic
 
 ## Description
 The Swots Bar Component displays the associate's name, batch id, a create SWOT button, and filter by start to end date input fields. This allows a Staging Manager to filter SWOTs based on relevance or time period.
+
 How it works:
 Upon entering the view SWOTs page, the SWOTs bar provides an interface to create and filter SWOTs along with displaying the associate's name and batch id. The start date initializes to 14 days prior to the batch graduation date in the Evaluations useEffect function. The start date, end date, and current associate are imported in to this component from the Redux store swotReducer. Dates are rounded to the nearest day, which prevents SWOTs from generating multiple reports in the same day. However, a SWOT report will be generated every day that it is edited.
 
